@@ -22,11 +22,11 @@ It measures SpO₂ and heart rate, shows them on an OLED screen and announces th
 ## Testing
 Tested on 18 healthy adults (ages 18 to 58). SpO₂ mean absolute error was 2.72 percentage points (MAPE 2.78%). Best-case heart rate was within ±1 BPM. Every subject finished a measurement using voice prompts alone.
 Reference device used: [Noise Smart watch].
-
+**COMPARISION**
 ![Comparison with smartwatch](images/v2/smartwatch-comparison.jpg)
-
-![Testing](images/v1/testing.jpg)
-
+**TESTING**
+![Testing](images/v2/testing.jpg)
+**CIRCUIT**
 ![Circuit](images/Circuit.png)
 
 Demo video: [Soon launch in my YouTube]
