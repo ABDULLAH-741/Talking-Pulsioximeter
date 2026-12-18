@@ -24,7 +24,9 @@ Tested on 18 healthy adults (ages 18 to 58). SpO₂ mean absolute error was 2.72
 Reference device used: [Noise Smart watch].
 
 ![Comparison with smartwatch](images/v2/smartwatch-comparison.jpg)
+
 ![Testing](images/v1/testing.jpg)
+
 ![Circuit](images/Circuit.png)
 
 Demo video: [Soon launch in my YouTube]
