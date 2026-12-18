@@ -47,7 +47,7 @@ I chose the hardware, wired and tested everything, and fixed the problems. The f
 | v2 | ESP32-C3 | Better, but not the final choice |
 | v3 (final) | XIAO ESP32-S3 | Stable, working build |
 
-![v1 with Arduino Nano](images/v1/arduino-nano.jpg)
+![v1 with Arduino Nano](images/v1/arduino-nano1.jpg)
 *v1: first test with Arduino Nano*
 ## Next steps
 A custom KiCad PCB (Gerber files are in `hardware/`) and a 3D-printed FreeCAD enclosure.
