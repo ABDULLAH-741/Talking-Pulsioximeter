@@ -56,4 +56,4 @@ I chose the hardware, wired and tested everything, and fixed the problems. The f
 A custom KiCad PCB (Gerber files are in `hardware/`) and a 3D-printed FreeCAD enclosure.
 
 ## Contact
-(LinkDn).[https://www.linkedin.com/in/s-abdullah741]
+[LinkDn](https://www.linkedin.com/in/s-abdullah741)
