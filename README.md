@@ -1,5 +1,6 @@
 # Talking Pulse Oximeter
 
+**THIS IS MY COLLEGE FINAL YEAR PROECT**
 A low-cost, voice-guided pulse oximeter for visually impaired and sighted users alike. Final year project, built for Thaaikarangal Charitable Trust (welfare of blind and visually impaired people). Build cost: under ₹1,500 (commercial ones sell for ₹2,000 to ₹5,000).
 
 > Hobby and student project. **Not a medical device.** Do not use it for medical decisions.
